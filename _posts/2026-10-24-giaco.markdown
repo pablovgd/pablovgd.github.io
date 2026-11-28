@@ -14,25 +14,63 @@ A good friend of mine asked me if I could do some maintenance on his MTB. A quit
 
 ![side_shot_2](/docs/assets/giaco/side_old.jpg)
 
-Nevertheless, the bike itself defintly had potential and had a lot of good quality components installed: Ritchey seatpost, stem and headset, Shimano Deore XT groupset (with integrated shifters in the brakes; I had never seen this on a MTB!).
+Nevertheless, the bike itself definitely had potential and had a lot of good quality components installed: Ritchey seatpost, stem and headset, Shimano Deore XT groupset (with integrated shifters in the brakes; I had never seen this on a MTB!).
 
 ## Diagnosis and work to do
 
 Apart from first needing a thorough clean, there was quite a lot to do to get this bike in a safely rideable and also enjoyable state.
 
 - Tires needed replacement
-- Brakes did not work whatsover
+- Brakes did not work whatsoever
 - Shifting also was completely dead
 - Saddle and grips were pretty destroyed
 - Chain and cassette were rusted and worn
 - Headset bearings were really crunchy
 - Locking mechanism for the suspension was broken
 
+## The restoration
+
+The most tasks were pretty straightforward. After giving the bike a clean, I installed a new chain and new cassette. I inspected the bottom bracket and chainrings as well, but everything looked fine in that area. For tires I mounted Continental Cross Kings  (26x2.00", TLR), which I think are great modern tires in 26 inch. I mounted them with inner tubes for now, with the option to convert to tubeless later on. 
+
+On to the more difficult tasks: the brakes. The discs were still in decent enough shape, but the pads were completely dead. Even worse, pulling the brake levers did not engage the brakes in the slightest. A good brake bleed was long overdue. I had to research a bit on beforehand on how to bleed these levers, I had never sheen integrated shifters/brakes on a MTB before! In general, my preferred method for bleeding any brake is gravity bleeding (well explained here: https://www.youtube.com/watch?v=o-YvMRJunwo). It does not involve any syringes etc. but does require some creativity if you have to perform this task alone to not spill brake fluid everywhere.
+
+![bleed_1](/docs/assets/giaco/bleed_1.JPG)
+
+![bleed_2](/docs/assets/giaco/bleed_2.JPG)
+
+Another more laborious task was changing the shifting cables. Overall this was pretty easy due to the cables being external, but the integrated shifters themselves where a horror to work on, requiring to be opened with super tiny screws and plastic bits. Cable wise I decided to commit to the black and yellow theme the bike kinda had going on, and I was very pleased with the result. I also changed the cable and locking mechanism for the suspension, which was an easy job.
+
+Finally, the last difficult task I decided to do was replacing the headset. I contemplated a lot on whether to do this or not, but in the end I would feel like doing only half the job right if I left the bearings as crunchy as they were. It really hampers the feel of a well maintained bike if the steering is stiff and crunchy. The bike used a headset system with integrated bearings, so the only way to replace the bearings is to replace the headset. I needed a headset removal tool and press for this, luckily my friend agreed to cover this cost as payment for my work done on the bike. 
+
+![filth_1](/docs/assets/giaco/filthy_1.JPG)
+
+![filth_2](/docs/assets/giaco/filthy_2.JPG)
+
+![forktube](/docs/assets/giaco/forktube.JPG)
 
 
 
+Other easy tasks were changing out the saddle, installing new grips and mounting new bottle cages, these still make a great difference in overall appearance!
+
+## Concluding remarks
+
+In the end this bike turned out really nice. The high-end components now work like they should, and in combination with the new tires the bike rode really smooth again. I really enjoy restoring bikes like this to their former glory, and even adding some extra bling and originality. It shows that cool bikes do not have to cost a fortune and old bikes still can serve for many fun kilometers. 
 
 ## Gallery
+![side_shot](/docs/assets/giaco/side_new.JPG)
+
+
+![back_half](/docs/assets/giaco/back_ half.JPG)
+
+![back_fork](/docs/assets/giaco/backfork.JPG)
+
+![derry](/docs/assets/giaco/derailleur.JPG)
+
+![front_tire](/docs/assets/giaco/front_tire.JPG)
+
+![handle](/docs/assets/giaco/handlebar.JPG)
+
+![stem](/docs/assets/giaco/stem.JPG)
 
 
 ## Replaced parts
@@ -50,3 +88,4 @@ Apart from first needing a thorough clean, there was quite a lot to do to get th
 | Stickers            | Rock Shox                               |
 | Bottle cages        | Lezyne side load             |
 | Inner tubes         | Continental MTB - 26"                   |
+| Suspension lock         | Rock Shox                 |
