@@ -19,3 +19,7 @@ Grandfather's 1980's Steel  Race Bike:
 1998 Specialized Hardrock:
 
 [![Hard](./docs/assets/specialized/side.jpeg)](https://pablovgd.github.io/bikes/2025/02/25/hardrock.html)
+
+2000 something Giacomelli:
+
+[![Giaco](./docs/assets/giaco/side_new.JPG)](https://pablovgd.github.io/bikes/2026/10/24/giaco.html)
