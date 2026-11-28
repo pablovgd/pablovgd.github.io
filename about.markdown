@@ -15,4 +15,7 @@ I'm a guy from Belgium that found a passion in riding and
  * 2017 Giant TCR Advanced
  * 1998 Specialized Hardrock
 
+ Retired/sold bikes:
+ * 1997 Giant CFR
+
 <img align ="right;" src="/docs/assets/profile_pic.jpg">

@@ -34,19 +34,19 @@ The most tasks were pretty straightforward. After giving the bike a clean, I ins
 
 On to the more difficult tasks: the brakes. The discs were still in decent enough shape, but the pads were completely dead. Even worse, pulling the brake levers did not engage the brakes in the slightest. A good brake bleed was long overdue. I had to research a bit on beforehand on how to bleed these levers, I had never sheen integrated shifters/brakes on a MTB before! In general, my preferred method for bleeding any brake is gravity bleeding (well explained here: https://www.youtube.com/watch?v=o-YvMRJunwo). It does not involve any syringes etc. but does require some creativity if you have to perform this task alone to not spill brake fluid everywhere.
 
-![bleed_1](/docs/assets/giaco/bleed_1.JPG)
+![bleed_1](/docs/assets/giaco/bleed_1.jpg)
 
-![bleed_2](/docs/assets/giaco/bleed_2.JPG)
+![bleed_2](/docs/assets/giaco/bleed_2.jpg)
 
 Another more laborious task was changing the shifting cables. Overall this was pretty easy due to the cables being external, but the integrated shifters themselves where a horror to work on, requiring to be opened with super tiny screws and plastic bits. Cable wise I decided to commit to the black and yellow theme the bike kinda had going on, and I was very pleased with the result. I also changed the cable and locking mechanism for the suspension, which was an easy job.
 
 Finally, the last difficult task I decided to do was replacing the headset. I contemplated a lot on whether to do this or not, but in the end I would feel like doing only half the job right if I left the bearings as crunchy as they were. It really hampers the feel of a well maintained bike if the steering is stiff and crunchy. The bike used a headset system with integrated bearings, so the only way to replace the bearings is to replace the headset. I needed a headset removal tool and press for this, luckily my friend agreed to cover this cost as payment for my work done on the bike. 
 
-![filth_1](/docs/assets/giaco/filthy_1.JPG)
+![filth_1](/docs/assets/giaco/filthy_1.jpg)
 
-![filth_2](/docs/assets/giaco/filthy_2.JPG)
+![filth_2](/docs/assets/giaco/filthy_2.jpg)
 
-![forktube](/docs/assets/giaco/forktube.JPG)
+![forktube](/docs/assets/giaco/forktube.jpg)
 
 
 
@@ -60,7 +60,7 @@ In the end this bike turned out really nice. The high-end components now work li
 ![side_shot](/docs/assets/giaco/side_new.JPG)
 
 
-![back_half](/docs/assets/giaco/back_ half.JPG)
+![back_half](/docs/assets/giaco/back_half.JPG)
 
 ![back_fork](/docs/assets/giaco/backfork.JPG)
 
